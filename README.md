@@ -10,7 +10,7 @@ I am a results-oriented AI Engineer specializing in building and deploying intel
 
 * **Status:** **🎓 Recent Graduate**
 * **Key Focus:** RAG Architectures, Agentic System, Computer Vision, MLOps, Statistical Rigor
-* **Looking For:** Full-Time ML/GenAI Engineering opportunities
+* **Looking For:** Full-Time Data science, ML/GenAI Engineering opportunities
 * **Location:** **📍 France** (Open to relocation for roles that combine innovation, system deployment, and measurable impact)
 
 ---
