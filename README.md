@@ -2,14 +2,14 @@
 
 **Master of Science in Data Science & Artificial Intelligence** | Actively seeking a full-time role in **Generative AI, Agentic System, or Computer Vision.**
 
-I am a results-oriented AI Engineer specializing in building and deploying intelligent systems. My expertise lies at the intersection of **Deep Learning**, **Natural Language Processing (NLP)**, **Generative AI** and **MLOps**, with a core mission to turn complex data into measurable business impact.
+I am a results-oriented Data Scientist and ML/AI Engineer specializing in building and deploying production ready ML/DL and intelligent systems. My expertise lies at the intersection of **Machine Learning**, **Natural Language Processing (NLP)**, **Generative AI** and **MLOps**, with a core mission to turn complex data into measurable business impact.
 
 ---
 
 ### **🎯 My Focus & Career Status**
 
-* **Status:** **🎓 Recent Graduate**
-* **Key Focus:** RAG Architectures, Agentic System, Computer Vision, MLOps, Statistical Rigor
+* **Status:** **🎓 Graduate**
+* **Key Focus:** Machine Learning, Natural Language Processing, RAG Architectures, Agentic System, Computer Vision, MLOps, Statistical Rigor
 * **Looking For:** Full-Time Data science, ML/GenAI Engineering opportunities
 * **Location:** **📍 France** (Open to relocation for roles that combine innovation, system deployment, and measurable impact)
 
@@ -22,6 +22,7 @@ My professional experience is centered on developing and optimizing production-r
 **1. Machine Learning Engineer** (Body.Scratch, NetherLands)
 * Migrated Computer Vision systems to Transformer architectures, boosting **precision by +118%** and **recall by +22%** in human action recognition.
 * Optimized video inference pipelines, improving processing **efficiency by 35%**.
+* Built LLM-powered AI assistant for real-time performance summaries and teacher-facing dashboard.
 
 **2. NLP Research Intern** (INRIA-UCA, France)
 * Developed an LLM-based pipeline for cancer treatment recommendation, which improved data extraction **accuracy by 40%**.
