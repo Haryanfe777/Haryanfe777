@@ -19,18 +19,21 @@ I am a results-oriented Data Scientist and ML/AI Engineer specializing in buildi
 
 My professional experience is centered on developing and optimizing production-ready AI solutions:
 
-**1. Machine Learning Engineer** (Body.Scratch, NetherLands)
-* Migrated Computer Vision systems to Transformer architectures, boosting **precision by +118%** and **recall by +22%** in human action recognition.
-* Optimized video inference pipelines, improving processing **efficiency by 35%**.
-* Built LLM-powered AI assistant for real-time performance summaries and teacher-facing dashboard.
+**Now: Data Scientist, AI Evaluation** (Independent Contractor, Ethos, Mercor, Outlier AI)
+* Expert evaluation of AI model outputs in data science, code and reasoning for a leading AI lab.
 
-**2. NLP Research Intern** (INRIA-UCA, France)
+**1. Machine Learning Engineer** (Body.Scratch, Netherlands)
+* Migrated a production human action recognition system to Transformer architectures, boosting per-class **precision by +118%** and **recall by +22%** across 17 categories.
+* Built GPU-optimised video and pose pipelines, cutting preprocessing and training time by **35%**.
+* Built an LLM assistant for student and class performance summaries, cutting teacher analytics workload by **60%**.
+
+**2. NLP Research Engineer Intern** (Inria, Université Côte d'Azur, France)
 * Developed an LLM-based pipeline for cancer treatment recommendation, which improved data extraction **accuracy by 40%**.
 * Engineered a custom **RAG system** achieving **85% precision / 90% recall** on medical documents.
 
-**3. Data Scientist Intern** (ACRI-ST, France)
-* Automated the classification of 100k+ satellite images with CNNs, improving accuracy by **25%**.
-* Reduced processing time by **35%** via memory-optimized transfer learning.
+**3. Data Scientist Apprentice** (ACRI-ST, France)
+* Classified 100k+ satellite images with transfer learning on CNNs, improving held-out accuracy over the baseline by **25%**.
+* Cut end-to-end processing time by **35%** by optimising data loading and batch inference.
 
 ---
 
@@ -51,17 +54,16 @@ I leverage cloud-agnostic tools and modern frameworks to design robust MLOps pip
 ![LangChain](https://img.shields.io/badge/-LangChain-1F4F24?style=for-the-badge&logo=anaconda&logoColor=white)
 
 #### **Cloud & Deployment (MLOps):**
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/-GoogleCloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 ---
 
 ### **💡 Highlighted Projects**
 
-* **Prompt Optimization Toolkit - HR Assistant:** Full-stack RAG assistant built on FastAPI and React, featuring **LLM Ops (A/B testing, versioning)** and robust security (JWT, persistence). Reduced HR query response time by **60%**.
+* **[invoice-recon-agent](https://github.com/Haryanfe777/invoice-recon-agent):** An accounts-payable agent (LangGraph, Mistral function calling, FastAPI) that checks invoices against the bank ledger and refuses when the evidence does not support an answer. **89.8% accuracy on a held-out set (baseline 79.6%)**, 2.9 s median latency, every request traced. Under load it hit the provider's rate limit (100% errors at 10 users); a shared rate limiter brought errors to **0% at 20 concurrent users**.
+* **[PromptOpt, HR assistant](https://github.com/Haryanfe777/PromptOpt):** Full-stack RAG assistant (FastAPI, React) with prompt versioning, LLM-as-judge evaluation, guardrails and JWT roles. A Locust load test found the server blocking on every model call and deadlocking its database pool at 20 users; after the fix it serves **29 req/s at 20 users instead of 1.2 (24x)**, median latency flat at 0.62 s with a 500 ms model.
 * **Multilingual Document Q&A Bot:** Developed a RAG system for multilingual contexts with advanced features like **conversational memory** and custom retrievers for high-accuracy multi-document reasoning.
 * **Causal Inference with ML Models:** Applied rigorous statistical methods (AIPW & IPW) to estimate treatment effects, demonstrating a deep understanding of statistical modeling and counterfactual analysis.
 
@@ -79,6 +81,5 @@ I leverage cloud-agnostic tools and modern frameworks to design robust MLOps pip
 Ready to collaborate on challenging AI projects or discuss full-time roles.
 
 * [**LinkedIn**](https://www.linkedin.com/in/habeeb-olawale-hammed-a5156b153)
-* [**Email**](hammedhabeeb13137954@gmail.com) 
+* [**Email**](mailto:hammedhabeeb13137954@gmail.com)
 * [**Medium**](http://medium.com/@hammedhabeeb13137954)
-```eof
